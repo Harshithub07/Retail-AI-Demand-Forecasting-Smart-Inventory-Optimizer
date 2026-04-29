@@ -1,0 +1,8 @@
+MODEL EVALUATION METRICS
+========================================
+
+        Model  RMSE  MAE  R² Score  MAPE (%)
+      XGBoost  8.05 5.99    0.9276     14.08
+Random Forest  9.19 6.76    0.9057     15.51
+
+Best Model: XGBoost
